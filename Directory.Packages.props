@@ -40,6 +40,8 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
+    <!-- Pin transitive System.Text.Json to patched version (GHSA-jhxf-6qff-p2jg, GHSA-mr7c-36pq-2g89) -->
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion
       Include="Microsoft.Extensions.Options.ConfigurationExtensions"
       Version="11.0.1"
